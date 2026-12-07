@@ -1,0 +1,84 @@
+/* ptofil */
+.profil {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    padding: 48px 32px;
+}
+
+.profil > div {
+    flex: 1;
+    min-width: 240px;
+}
+
+.profil h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 8px 0;
+}
+
+.aksen {
+    color: var(--pink-dark);
+}
+
+/* PP FOTO */
+
+.foto {
+    max-width: 280px;
+    aspect-ratio: 1;
+    padding: 8px;
+    border-radius: 50%;
+    background: var(--pink);
+}
+
+.foto img {
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.sosmed {
+    margin-top: 24px;
+}
+
+.sosmed a {
+    display: inline-grid;
+    place-items: center;
+    width: 88px;
+    height: 33px;
+    margin-right: 14px;
+    border: 1px solid var(--pink-dark);
+    border-radius: 25px;
+    color: var(--pink-dark);
+}
+
+.sosmed a:hover {
+    background: var(--pink);
+}
+
+
+.tombol {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 28px;
+    background: var(--pink-dark);
+    color: white;
+    border-radius: 30px;
+}
+
+.tombol:hover {
+    background: var(--gelap);
+}
+
+
+@media (max-width: 600px) {
+    .profil {
+        padding: 32px 20px;
+        text-align: center;
+    }
+
+    .foto {
+        margin: 0 auto;
+    }
+}

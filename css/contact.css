@@ -1,0 +1,62 @@
+/* informasi kontak */
+.kontak-info {
+    margin-top: 20px;
+}
+
+.kontak-info p {
+    margin-bottom: 12px;
+    color: var(--teks);
+}
+
+.kontak-info a {
+    color: var(--pink-dark);
+    text-decoration: none;
+}
+
+
+/* btn kontak */
+
+.kontak {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.tombol-kontak {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 130px;
+    padding: 12px 24px;
+    border: 1px solid var(--pink);
+    border-radius: 50px;
+    color: var(--pink-dark);
+    background: transparent;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.tombol-kontak.aktif,
+.tombol-kontak:hover {
+    background: var(--beige);
+}
+
+.tombol-kontak:hover {
+    transform: translateY(-3px);
+}
+
+
+
+@media (max-width: 600px) {
+    .kontak {
+        gap: 12px;
+    }
+
+    .tombol-kontak {
+        min-width: 110px;
+        padding: 10px 18px;
+        font-size: 16px;
+    }
+}
